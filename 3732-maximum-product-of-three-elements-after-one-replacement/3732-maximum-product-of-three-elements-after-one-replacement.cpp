@@ -1,8 +1,8 @@
 class Solution {
 public:
     long long maxProduct(vector<int>& nums) {
-        long long largest=INT_MIN;
-        long long sec_largest=INT_MIN;
+        long long largest=0;
+        long long sec_largest=0;
         int n=nums.size();
 
         for(int i=0;i<n;i++){

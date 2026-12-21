@@ -43,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0852-peak-index-in-a-mountain-array](https://github.com/Satyamprjp/leetcodeproblem__/tree/master/0852-peak-index-in-a-mountain-array) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Satyamprjp/leetcodeproblem__/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Satyamprjp/leetcodeproblem__/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Satyamprjp/leetcodeproblem__/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Satyamprjp/leetcodeproblem__/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Satyamprjp/leetcodeproblem__/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/Satyamprjp/leetcodeproblem__/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
@@ -70,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/Satyamprjp/leetcodeproblem__/tree/master/0125-valid-palindrome) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Satyamprjp/leetcodeproblem__/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Satyamprjp/leetcodeproblem__/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Satyamprjp/leetcodeproblem__/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Satyamprjp/leetcodeproblem__/tree/master/2149-rearrange-array-elements-by-sign) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Satyamprjp/leetcodeproblem__/tree/master/3884-first-matching-character-from-both-ends) |
 ## Sorting
@@ -134,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0058-length-of-last-word](https://github.com/Satyamprjp/leetcodeproblem__/tree/master/0058-length-of-last-word) |
 | [0125-valid-palindrome](https://github.com/Satyamprjp/leetcodeproblem__/tree/master/0125-valid-palindrome) |
 | [1844-replace-all-digits-with-characters](https://github.com/Satyamprjp/leetcodeproblem__/tree/master/1844-replace-all-digits-with-characters) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Satyamprjp/leetcodeproblem__/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Satyamprjp/leetcodeproblem__/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Satyamprjp/leetcodeproblem__/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Satyamprjp/leetcodeproblem__/tree/master/3884-first-matching-character-from-both-ends) |

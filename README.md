@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/Satyamprjp/leetcodeproblem__/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Satyamprjp/leetcodeproblem__/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Satyamprjp/leetcodeproblem__/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Satyamprjp/leetcodeproblem__/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Satyamprjp/leetcodeproblem__/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Satyamprjp/leetcodeproblem__/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/Satyamprjp/leetcodeproblem__/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
@@ -114,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/Satyamprjp/leetcodeproblem__/tree/master/0268-missing-number) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Satyamprjp/leetcodeproblem__/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0560-subarray-sum-equals-k](https://github.com/Satyamprjp/leetcodeproblem__/tree/master/0560-subarray-sum-equals-k) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Satyamprjp/leetcodeproblem__/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/Satyamprjp/leetcodeproblem__/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/Satyamprjp/leetcodeproblem__/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3731-find-missing-elements](https://github.com/Satyamprjp/leetcodeproblem__/tree/master/3731-find-missing-elements) |
@@ -127,6 +129,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0169-majority-element](https://github.com/Satyamprjp/leetcodeproblem__/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/Satyamprjp/leetcodeproblem__/tree/master/0229-majority-element-ii) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Satyamprjp/leetcodeproblem__/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
@@ -140,6 +143,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/Satyamprjp/leetcodeproblem__/tree/master/0125-valid-palindrome) |
 | [1844-replace-all-digits-with-characters](https://github.com/Satyamprjp/leetcodeproblem__/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Satyamprjp/leetcodeproblem__/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Satyamprjp/leetcodeproblem__/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Satyamprjp/leetcodeproblem__/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Satyamprjp/leetcodeproblem__/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Satyamprjp/leetcodeproblem__/tree/master/3884-first-matching-character-from-both-ends) |

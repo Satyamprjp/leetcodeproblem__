@@ -284,4 +284,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Satyamprjp/leetcodeproblem__/tree/master/0852-peak-index-in-a-mountain-array) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/Satyamprjp/leetcodeproblem__/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
